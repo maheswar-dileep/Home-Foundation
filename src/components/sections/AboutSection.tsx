@@ -16,12 +16,15 @@ const ABOUT_CONTENT = {
   ctaLabel: "Discover Our Services",
   ctaHref: "#services",
   primaryImage: {
-    src: "/images/about-care-placeholder.jpg",
-    alt: "A compassionate caregiver sitting with smiling senior community members in a sunlit room",
+    src: "/images/about/about-elderly-care.jpg",
+    alt: "A smiling caregiver chatting with an elderly woman in a saree and an elderly man in a warm, sunlit living room",
+    /** Portrait arch crop of a wide photo: keep the caregiver and the woman in frame. */
+    position: "38% 50%",
   },
   secondaryImage: {
-    src: "/images/service-children-care.jpg",
-    alt: "An educator guiding a happy young child with wooden blocks in a calm learning room",
+    src: "/images/about/about-children-learning.jpg",
+    alt: "A teacher smiling as a young girl builds with wooden blocks in a bright classroom",
+    position: "56% 50%",
   },
 } as const;
 
@@ -119,9 +122,12 @@ export function AboutSection({ id = "about", className }: SectionProps) {
                 <Image
                   src={ABOUT_CONTENT.primaryImage.src}
                   alt={ABOUT_CONTENT.primaryImage.alt}
+                  style={{
+                    objectPosition: ABOUT_CONTENT.primaryImage.position,
+                  }}
                   fill
                   sizes="(max-width: 1024px) 58vw, 34vw"
-                  className="object-cover object-center"
+                  className="object-cover"
                 />
               </div>
             </div>
@@ -171,9 +177,12 @@ export function AboutSection({ id = "about", className }: SectionProps) {
                 <Image
                   src={ABOUT_CONTENT.secondaryImage.src}
                   alt={ABOUT_CONTENT.secondaryImage.alt}
+                  style={{
+                    objectPosition: ABOUT_CONTENT.secondaryImage.position,
+                  }}
                   fill
                   sizes="(max-width: 1024px) 42vw, 24vw"
-                  className="object-cover object-center"
+                  className="object-cover"
                 />
               </div>
             </div>

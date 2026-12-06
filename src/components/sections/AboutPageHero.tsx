@@ -65,8 +65,8 @@ export function AboutPageHero() {
         title="Where care feels like family"
         description="Supporting children with diverse abilities and senior citizens with warmth, compassion, and professionalism."
         image={{
-          src: "/images/about-care-placeholder.jpg",
-          alt: "A compassionate caregiver sitting with smiling senior community members in a sunlit room",
+          src: "/images/about/about-elderly-care.jpg",
+          alt: "A smiling caregiver chatting with an elderly woman in a saree and an elderly man in a warm, sunlit living room",
         }}
         primaryAction={{ label: "Our services", href: "/services" }}
         secondaryAction={{ label: "Contact us", href: "/contact" }}
