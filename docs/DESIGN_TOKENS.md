@@ -71,7 +71,7 @@
 | Token | Value | Tailwind Class | Usage |
 |---|---|---|---|
 | `--font-script` | `Style Script` (`--font-script-var`) | `font-script` | Small decorative section eyebrow labels only |
-| `--font-heading` | `Fraunces` (`--font-heading-var`) | `font-heading` | Hero headline, main section headings, highlighted statements |
+| `--font-heading` | `Lora` (`--font-heading-var`) | `font-heading` | Hero headline, main section headings, highlighted statements |
 | `--font-body` | `Plus Jakarta Sans` (`--font-body-var`) | `font-body` | Body copy, navigation, buttons, cards, footer |
 
 ### Reusable Typography Utility Classes (`src/app/globals.css`)
@@ -79,9 +79,9 @@
 | Class | Font | Responsive Scale | Purpose |
 |---|---|---|---|
 | `.typo-label` | Style Script | `1.5rem` → `1.75rem` | Section eyebrow label with subtle bottom accent border |
-| `.typo-hero` | Fraunces | `2.25rem` → `3rem` → `3.75rem` | Primary hero headline (`text-forest`) |
-| `.typo-heading` | Fraunces | `1.875rem` → `2.25rem` → `2.75rem` | Main section headings (`text-forest`) |
-| `.typo-subheading` | Fraunces | `1.25rem` → `1.5rem` | Secondary headings |
+| `.typo-hero` | Lora | `2.25rem` → `3rem` → `3.75rem` | Primary hero headline (`text-forest`) |
+| `.typo-heading` | Lora | `1.875rem` → `2.25rem` → `2.75rem` | Main section headings (`text-forest`) |
+| `.typo-subheading` | Lora | `1.25rem` → `1.5rem` | Secondary headings |
 | `.typo-body` | Plus Jakarta Sans | `1rem` → `1.125rem` | Body paragraphs (`leading-relaxed`) |
 
 ### Font Size Scale

@@ -113,7 +113,7 @@ In addition to **HOME Young** and **HOME Lifeplus**, the current site lists four
 
 ## 7. Review of Current Website — Gaps & Recommendations
 
-1. **Platform & Visual Redesign:** Currently built on FlexiFunnels with generic corporate/funnel styling (navy `#1E2251`, teal `#1F8A83`, orange `#F5860D`, Poppins/Nunito). Our new Next.js build will replace this with the warm, calm, human-centered aesthetic (cream, sage, forest green, Style Script + Fraunces + Plus Jakarta Sans).
+1. **Platform & Visual Redesign:** Currently built on FlexiFunnels with generic corporate/funnel styling (navy `#1E2251`, teal `#1F8A83`, orange `#F5860D`, Poppins/Nunito). Our new Next.js build will replace this with the warm, calm, human-centered aesthetic (cream, sage, forest green, Style Script + Lora + Plus Jakarta Sans).
 2. **Scope Alignment:** The current site includes broad career/AI/SPSS training alongside elderly and children's care. Confirm with the client whether the new landing page should center primarily on **HOME Lifeplus** (elderly care) + **HOME Young** (special-needs children) + Volunteering/Donations, or retain all four service pillars.
 3. **Donation & Volunteering Pathways:** The live site has *"Partner With Us"* and *"Book a Consultation"* CTAs, but lacks dedicated donation details (bank/UPI/80G tax info if applicable) and a structured volunteer application pathway.
 4. **Gallery & Authentic Photography:** `#gallery` is currently hidden (`display: none`) on the live homepage and uses Unsplash placeholder photos in JS. Genuine, permission-granted foundation photos are needed.

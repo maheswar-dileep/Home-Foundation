@@ -10,7 +10,7 @@ import "./globals.css";
  *
  * Typography system is centralized in src/lib/fonts.ts:
  * - Style Script (--font-script): decorative section labels
- * - Fraunces (--font-heading): main headings and highlighted statements
+ * - Lora (--font-heading): main headings and highlighted statements
  * - Plus Jakarta Sans (--font-body): body copy, navigation, buttons, cards, footer
  */
 

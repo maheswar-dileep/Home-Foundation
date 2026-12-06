@@ -62,14 +62,14 @@ Follow a defined spacing scale rigorously. Consistency in spacing creates visual
 | Role | Font Family | CSS Token / Utility | Usage |
 |---|---|---|---|
 | **Section Labels** | **Style Script** | `--font-script` / `font-script` / `.typo-label` | Small decorative section eyebrow labels (*About us*, *Our services*, *Our mission*, *Our activities*, *Our gallery*, *Contact us*), typically paired with a subtle underline or decorative accent |
-| **Main Headings** | **Fraunces** | `--font-heading` / `font-heading` / `.typo-hero`, `.typo-heading` | Hero headline, main section headings, important content headings, highlighted statements (editorial serif in dark forest green) |
+| **Main Headings** | **Lora** | `--font-heading` / `font-heading` / `.typo-hero`, `.typo-heading` | Hero headline, main section headings, important content headings, highlighted statements (editorial serif in dark forest green) |
 | **Body & UI** | **Plus Jakarta Sans** | `--font-body` / `font-body` / `.typo-body` | Paragraphs, navigation, buttons, descriptions, cards, supporting information, footer content |
 
 ### Typography Hierarchy & Usage Rules
 
 1. **Section label:** `Style Script` — subtle, expressive eyebrow accent only.
-2. **Main section heading:** `Fraunces` — strong, editorial serif in dark forest green (`text-forest`), responsive sizing.
-3. **Subheadings:** `Fraunces` or `Plus Jakarta Sans`, depending on context.
+2. **Main section heading:** `Lora` — strong, editorial serif in dark forest green (`text-forest`), responsive sizing.
+3. **Subheadings:** `Lora` or `Plus Jakarta Sans`, depending on context.
 4. **Body paragraphs:** `Plus Jakarta Sans` — comfortable readability, relaxed line height (`1.7`).
 5. **Buttons and navigation:** `Plus Jakarta Sans` — consistent weights and clear legibility.
 

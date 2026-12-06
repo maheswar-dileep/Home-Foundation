@@ -29,7 +29,7 @@ const IMPACT_STATS = [
  * Impact Stats / Numbers Section
  *
  * Clean four-column metric bar with hairline vertical dividers on desktop,
- * displaying HOME Foundation's key figures in editorial Fraunces numerals
+ * displaying HOME Foundation's key figures in editorial Lora numerals
  * paired with concise Plus Jakarta Sans labels.
  */
 export function ImpactStatsSection({ id = "impact", className }: SectionProps) {

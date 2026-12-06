@@ -3,7 +3,7 @@
 /* ==========================================================================
    Foundation Design Tokens
    ==========================================================================
-   Typography tokens are APPROVED (Style Script, Fraunces, Plus Jakarta Sans).
+   Typography tokens are APPROVED (Style Script, Lora, Plus Jakarta Sans).
    Color, spacing, and shadow values remain directional until the Design
    Research Agent completes reference analysis.
    ========================================================================== */
@@ -124,7 +124,7 @@
     }
   }
 
-  /* Hero headline (Fraunces) */
+  /* Hero headline (Lora) */
   .typo-hero {
     font-family: var(--font-heading);
     font-size: 2.25rem;
@@ -146,7 +146,7 @@
     }
   }
 
-  /* Main section headings (Fraunces 600 — matching EldereeLife H2 proportions) */
+  /* Main section headings (Lora 600 — matching EldereeLife H2 proportions) */
   .typo-heading {
     font-family: var(--font-heading);
     font-size: 2.375rem;
@@ -168,7 +168,7 @@
     }
   }
 
-  /* Subheadings (Fraunces 600) */
+  /* Subheadings (Lora 600) */
   .typo-subheading {
     font-family: var(--font-heading);
     font-size: 1.375rem;

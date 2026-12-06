@@ -30,7 +30,7 @@ const ABOUT_CONTENT = {
  *
  * Implements EldereeLife's asymmetric editorial About layout adapted to
  * HOME Foundation's theme:
- * - Left: Style Script eyebrow ("About us"), Fraunces 600 heading, two Plus
+ * - Left: Style Script eyebrow ("About us"), Lora 600 heading, two Plus
  *   Jakarta Sans paragraphs, and soft sage pill CTA.
  * - Right: Tall arch-topped care photo paired with a shorter arch-topped
  *   photo, four-point sparkle motif, and circular "Explore Services" badge.
