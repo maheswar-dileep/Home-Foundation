@@ -8,8 +8,8 @@ import { Asterisk, ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { ServiceDetail } from "@/config/services";
 
-/** Soft surfaces rotated per service; the active tab shares its panel's tone. */
-const SURFACES = ["bg-accent-soft/50", "bg-sage-light", "bg-beige"] as const;
+/** One soft green surface for every panel; the active tab shares it. */
+const SURFACE = "bg-sage-light";
 
 interface ServicesTabsProps {
   services: readonly ServiceDetail[];
@@ -68,7 +68,6 @@ export function ServicesTabs({ services }: ServicesTabsProps) {
   };
 
   const service = services[active];
-  const surface = SURFACES[active % SURFACES.length];
 
   return (
     <div>
@@ -102,7 +101,7 @@ export function ServicesTabs({ services }: ServicesTabsProps) {
                   "font-body shrink-0 snap-start rounded-2xl border px-6 py-4 text-left transition-colors duration-200 sm:px-8 sm:py-5",
                   "focus-visible:outline-forest focus-visible:outline-2 focus-visible:outline-offset-2",
                   isActive
-                    ? cn("border-forest", SURFACES[index % SURFACES.length])
+                    ? cn("border-forest", SURFACE)
                     : "border-border hover:bg-cream bg-white"
                 )}
               >
@@ -150,8 +149,8 @@ export function ServicesTabs({ services }: ServicesTabsProps) {
         id={`${baseId}-panel`}
         aria-labelledby={`${baseId}-tab-${active}`}
         className={cn(
-          "mt-6 grid grid-cols-1 overflow-hidden rounded-[20px] transition-colors duration-300 sm:mt-8 lg:grid-cols-[47%_1fr]",
-          surface
+          "mt-6 grid grid-cols-1 overflow-hidden rounded-[20px] sm:mt-8 lg:grid-cols-[47%_1fr]",
+          SURFACE
         )}
       >
         <div
