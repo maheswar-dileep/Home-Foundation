@@ -10,6 +10,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { NavbarMobileMenu } from "@/components/layout/NavbarMobileMenu";
 
 const SCROLL_THRESHOLD_PX = 24;
+const DARK_HERO_ROUTES: readonly string[] = ["/"];
 
 /**
  * Top Navigation Bar
@@ -32,11 +33,10 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", updateScrollState);
   }, []);
 
-  const useLightBar = isScrolled;
-
-  const primaryLinks = siteConfig.navigation.filter(
-    (item) => item.label !== "Get Involved" && item.label !== "Contact"
-  );
+  // Only routes that open with a full-bleed dark photo hero get the
+  // transparent, light-text bar at the top; every other page starts solid.
+  const hasDarkHero = DARK_HERO_ROUTES.includes(pathname);
+  const useLightBar = isScrolled || !hasDarkHero;
 
   return (
     <header
@@ -49,56 +49,24 @@ export function Navbar() {
     >
       <Container size="wide">
         <div className="flex h-20 items-center justify-between gap-6">
-          {/* Left: Brand Logo + Divider + Desktop Links */}
+          {/* Left: wordmark + divider + desktop links */}
           <div className="flex items-center gap-7">
             <Link
               href="/"
-              className="group flex items-center gap-2.5 focus-visible:rounded-md"
               aria-label={`${siteConfig.name} home`}
+              className={cn(
+                "font-heading text-lg leading-none font-semibold tracking-tight whitespace-nowrap transition-colors focus-visible:rounded-md sm:text-xl",
+                useLightBar ? "text-text-primary" : "text-text-on-dark"
+              )}
             >
-              {/* Placeholder brand emblem until official vector logo is added to public/logos/ */}
+              HOME{" "}
               <span
                 className={cn(
-                  "flex h-8 w-8 items-center justify-center rounded-lg transition-colors",
-                  useLightBar
-                    ? "bg-forest text-text-on-dark group-hover:bg-forest-dark"
-                    : "text-text-on-dark bg-white/15 ring-1 ring-white/30 backdrop-blur-sm group-hover:bg-white/25"
+                  "font-normal transition-colors",
+                  useLightBar ? "text-text-secondary" : "text-text-on-dark/80"
                 )}
-                aria-hidden="true"
               >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  className="h-4.5 w-4.5"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M3 10.5L12 3l9 7.5" />
-                  <path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9" />
-                  <path d="M12 16c-1.8-1.4-3-2.6-3-4a1.8 1.8 0 0 1 3-1.3A1.8 1.8 0 0 1 15 12c0 1.4-1.2 2.6-3 4z" />
-                </svg>
-              </span>
-              <span className="flex flex-col">
-                <span
-                  className={cn(
-                    "font-heading text-lg leading-none font-semibold tracking-tight transition-colors",
-                    useLightBar ? "text-text-primary" : "text-text-on-dark"
-                  )}
-                >
-                  HOME{" "}
-                  <span
-                    className={cn(
-                      "font-normal transition-colors",
-                      useLightBar
-                        ? "text-text-secondary"
-                        : "text-text-on-dark/80"
-                    )}
-                  >
-                    Foundation
-                  </span>
-                </span>
+                Foundation
               </span>
             </Link>
 
@@ -112,9 +80,9 @@ export function Navbar() {
 
             <nav
               aria-label="Primary navigation"
-              className="hidden items-center gap-7 lg:flex"
+              className="hidden items-center gap-8 lg:flex"
             >
-              {primaryLinks.map((item) => {
+              {siteConfig.navigation.map((item) => {
                 const isActive =
                   item.href === "/" ? pathname === "/" : pathname === item.href;
 
@@ -122,8 +90,9 @@ export function Navbar() {
                   <Link
                     key={item.label}
                     href={item.href}
+                    aria-current={isActive ? "page" : undefined}
                     className={cn(
-                      "font-body text-sm font-medium transition-colors",
+                      "font-body text-[0.9375rem] font-medium transition-colors",
                       useLightBar
                         ? isActive
                           ? "text-forest font-semibold"
@@ -140,38 +109,20 @@ export function Navbar() {
             </nav>
           </div>
 
-          {/* Right: Secondary Link + Primary Pill CTA + Mobile Toggle */}
-          <div className="flex items-center gap-6">
-            <Link
-              href="/#get-involved"
-              className={cn(
-                "font-body hidden items-center gap-2 text-sm font-medium transition-colors lg:inline-flex",
-                useLightBar
-                  ? "text-text-primary hover:text-forest"
-                  : "text-text-on-dark hover:text-accent-soft"
-              )}
-            >
-              <span
-                className={cn(
-                  "h-1.5 w-1.5 rounded-full transition-colors",
-                  useLightBar ? "bg-forest" : "bg-accent-soft"
-                )}
-                aria-hidden="true"
-              />
-              <span>Get Involved</span>
-            </Link>
-
+          {/* Right: primary CTA + mobile toggle */}
+          <div className="flex items-center gap-3">
             <ButtonLink
-              href="#contact"
+              href={siteConfig.headerCta.href}
               variant="primary"
               size="md"
               className="hidden sm:inline-flex"
             >
-              Contact Us
+              {siteConfig.headerCta.label}
             </ButtonLink>
 
             <NavbarMobileMenu
               items={siteConfig.navigation}
+              cta={siteConfig.headerCta}
               isScrolled={useLightBar}
             />
           </div>

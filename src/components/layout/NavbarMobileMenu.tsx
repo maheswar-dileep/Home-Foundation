@@ -9,13 +9,18 @@ import type { NavItem } from "@/types";
 
 interface NavbarMobileMenuProps {
   items: readonly NavItem[];
+  cta: NavItem;
   isScrolled: boolean;
 }
 
 /**
  * Interactive mobile navigation drawer toggle and panel.
  */
-export function NavbarMobileMenu({ items, isScrolled }: NavbarMobileMenuProps) {
+export function NavbarMobileMenu({
+  items,
+  cta,
+  isScrolled,
+}: NavbarMobileMenuProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
@@ -72,12 +77,12 @@ export function NavbarMobileMenu({ items, isScrolled }: NavbarMobileMenuProps) {
             ))}
             <div className="border-border-light mt-4 border-t pt-4">
               <ButtonLink
-                href="#contact"
+                href={cta.href}
                 size="md"
                 className="w-full"
                 showArrow
               >
-                Contact Us
+                {cta.label}
               </ButtonLink>
             </div>
           </nav>

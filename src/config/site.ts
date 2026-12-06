@@ -48,12 +48,12 @@ export const siteConfig = {
   navigation: [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
-    { label: "Impact", href: "/#impact" },
-    { label: "Services", href: "/#services" },
-    { label: "Why Us", href: "/#why-choose-us" },
-    { label: "Get Involved", href: "/#get-involved" },
-    { label: "Contact", href: "#contact" },
+    { label: "Services", href: "/services" },
+    { label: "Contact", href: "/contact" },
   ],
+
+  /** Primary call to action on the right of the header (and mobile menu). */
+  headerCta: { label: "Register", href: "/contact" },
 
   /** Footer sections — structured for the footer component */
   footer: {
@@ -62,10 +62,10 @@ export const siteConfig = {
     quickLinks: [
       { label: "Home", href: "/" },
       { label: "About Us", href: "/about" },
-      { label: "Services", href: "/#services" },
+      { label: "Services", href: "/services" },
       { label: "Why Choose Us", href: "/#why-choose-us" },
       { label: "Get Involved", href: "/#get-involved" },
-      { label: "Contact", href: "#contact" },
+      { label: "Contact", href: "/contact" },
     ],
     legal: [
       { label: "Privacy Policy", href: "/privacy" },
