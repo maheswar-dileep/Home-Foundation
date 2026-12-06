@@ -29,7 +29,8 @@ export const siteConfig = {
     email: "info@homefoundation.com",
     officeEmail: "office.homefoundation@gmail.com",
     phones: ["+91 977 825 1489", "+91 807 807 1271"],
-    whatsapp: "https://wa.me/+918078071271",
+    /** Canonical wa.me format (digits only, no "+") so ?text= prefill works */
+    whatsapp: "https://wa.me/918078071271",
     location: "Kerala, India",
     address: "[Full Street Address — Kerala, India]",
     hours: "Mon – Sat, 9:00 AM – 6:00 PM",

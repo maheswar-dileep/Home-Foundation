@@ -19,7 +19,7 @@ const CTA_CONTENT = {
   description:
     "Trusted care, compassionate support, and daily guidance for your loved ones — nurturing dignity, growth, and peace of mind every day.",
   primaryLabel: "Get Involved",
-  primaryHref: "#contact",
+  primaryHref: "/contact",
   secondaryLabel: "Explore Services",
   secondaryHref: "#services",
 } as const;
