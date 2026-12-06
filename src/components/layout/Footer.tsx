@@ -4,12 +4,15 @@ import { Container } from "@/components/ui/Container";
 import { FooterNewsletterForm } from "@/components/layout/FooterNewsletterForm";
 
 const PROGRAMME_LINKS = [
-  { label: "HOME Lifeplus (Elderly)", href: "/#services" },
-  { label: "HOME Young (Children)", href: "/#services" },
-  { label: "Health & Wellbeing", href: "/#services" },
-  { label: "Personal Growth", href: "/#services" },
-  { label: "Professional Development", href: "/#services" },
-  { label: "Academic & Research", href: "/#services" },
+  { label: "HOME Lifeplus (Elderly)", href: "/services#lifeplus" },
+  { label: "HOME Young (Children)", href: "/services#young" },
+  { label: "Health & Wellbeing", href: "/services#wellbeing" },
+  { label: "Personal Growth", href: "/services#personal-growth" },
+  {
+    label: "Professional Development",
+    href: "/services#professional-development",
+  },
+  { label: "Institutions & Communities", href: "/services#institutions" },
 ] as const;
 
 /**
