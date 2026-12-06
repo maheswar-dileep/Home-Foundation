@@ -67,11 +67,11 @@ export function WhyChooseUsSection({
                 aria-hidden="true"
               />
               <Image
-                src="/images/why-choose-joyful.jpg"
-                alt="Smiling older woman and caregiver sharing a warm moment in a sunlit garden"
+                src="/images/why-choose-us/why-choose-garden.jpg"
+                alt="An elderly woman in a saree and a smiling young volunteer potting flowers together in a lush garden"
                 fill
                 sizes="(max-width: 1024px) 100vw, 42vw"
-                className="object-cover object-center"
+                className="object-cover object-[50%_35%]"
               />
             </div>
           </MotionFade>
